@@ -3,11 +3,11 @@ title: "Welcome to my website!"
 draft: false
 ---
 
-{{< figure src="image4.jpeg" alt="Me" width="250" align="center" caption="Girton College, Cambridge." >}}
+{{< figure src="image4.jpeg" alt="Me" width="250" align="center" caption="Girton College, Cambridge" >}}
 
 
 
-Hi! My name is Jiasen Liu. I'm currently a part iii student at Cambridge. 
+Hi! My name is Jiasen Liu. I'm currently a part iii (pure mathematics) student at Cambridge. 
 
 I'm interested in algebraic topology, particularly in motivic and equivariant homotopy theory, and their connections to algebraic K-theory and higher algebra. Recently, I become more interested in how classical ideas in chromatic homotopy theory or surgery theory are generalized to these settings.
 
